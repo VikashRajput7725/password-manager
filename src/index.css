@@ -1,0 +1,264 @@
+/* Container */
+.app-container {
+  font-family: Arial, sans-serif;
+  background-color: #f8fafc;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* Logo */
+.app-logo {
+  width: 180px;
+  display: block;
+  margin: 0 auto 20px;
+}
+
+/* Main container */
+.password-manager-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+}
+
+.password-manager-lg-image {
+  width: 300px;
+  margin-left: 20px;
+}
+
+/* Form */
+.add-password-container {
+  flex: 1;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+}
+
+.add-new-password-heading {
+  font-size: 20px;
+  margin-bottom: 16px;
+  color: #1e293b;
+}
+
+.input-container {
+  display: flex;
+  align-items: center;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 6px 10px;
+  margin-bottom: 12px;
+  background-color: #f1f5f9;
+}
+
+.input-icon {
+  width: 20px;
+  margin-right: 8px;
+}
+
+.input-field {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 14px;
+  color: #1e293b;
+}
+
+.add-button-container {
+  text-align: right;
+}
+
+.add-button {
+  background-color: #2563eb;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.3s;
+}
+
+.add-button:hover {
+  background-color: #1e40af;
+}
+
+/* Password list container */
+.passwords-container {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.passwords-header {
+  margin-bottom: 15px;
+}
+
+.passwords-count-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.your-passwords-heading {
+  font-size: 18px;
+  color: #1e293b;
+}
+
+.passwords-count {
+  background: #2563eb;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+/* Search */
+.search-input-container {
+  display: flex;
+  align-items: center;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 6px 10px;
+  margin-top: 12px;
+}
+
+.search-icon {
+  width: 18px;
+  margin-right: 6px;
+}
+
+.search-input-field {
+  border: none;
+  outline: none;
+  flex: 1;
+  background: transparent;
+  font-size: 14px;
+}
+
+/* Separator */
+.separator {
+  margin: 16px 0;
+  border: none;
+  border-top: 1px solid #e2e8f0;
+}
+
+/* Show passwords */
+.show-passwords-container {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.show-passwords-label {
+  font-size: 14px;
+  color: #475569;
+}
+
+/* No passwords */
+.no-passwords-container {
+  text-align: center;
+  color: #64748b;
+}
+
+.no-passwords-image {
+  width: 150px;
+  margin-bottom: 10px;
+}
+
+.no-passwords-text {
+  font-size: 16px;
+}
+
+/* Password list */
+.passwords-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.password-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 12px;
+  margin-bottom: 12px;
+  background-color: #f8fafc;
+}
+
+.password-item-details {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.password-website-initial {
+  background: #2563eb;
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+.password-details-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.password-website {
+  font-size: 14px;
+  font-weight: bold;
+  color: #1e293b;
+}
+
+.password-username {
+  font-size: 13px;
+  color: #475569;
+}
+
+.password-password {
+  font-size: 13px;
+  color: #1e40af;
+}
+
+.stars-image {
+  width: 80px;
+}
+
+/* Delete button */
+.delete-button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.delete-icon {
+  width: 20px;
+  transition: transform 0.2s;
+}
+
+.delete-button:hover .delete-icon {
+  transform: scale(1.1);
+}
+/* Responsive */
+@media (max-width: 768px) {
+  .password-manager-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
